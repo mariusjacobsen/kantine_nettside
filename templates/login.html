@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Logg inn{% endblock %}
+
+{% block content %}
+<h2>Logg inn</h2>
+<form method="POST">
+    <label for="brukernavn">Brukernavn</label>
+    <input type="text" id="brukernavn" name="brukernavn" required><br>
+
+    <label for="passord">Passord</label>
+    <input type="password" id="passord" name="passord" required><br>
+
+    {% if feil %}
+        <p style="color:red">{{ feil }}</p>
+    {% endif %}
+
+    <button type="submit">Logg inn</button>
+</form>
+{% endblock %}

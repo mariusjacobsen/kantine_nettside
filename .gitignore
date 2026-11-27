@@ -1,4 +1,6 @@
-   .venv/
-   venv/
-   .idea/
-   __pycache__/
+.venv/
+venv/
+env/
+.idea/
+__pycache__/
+config.py
